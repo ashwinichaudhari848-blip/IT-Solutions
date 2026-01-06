@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>IT Solutions</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+}
+
+/* HERO SECTION */
+.hero{
+    background:url("https://images.unsplash.com/photo-1519389950473-47ba0277781c");
+    background-size:cover;
+    background-position:center;
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.hero a{
+    background:#3a6cf4;
+    padding:12px 30px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* NAVBAR */
+nav{
+    background:white;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav a{
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:600;
+    color:#1f3c88;
+}
+
+/* SECTION */
+section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.section-title h2{
+    font-size:35px;
+    color:#1f3c88;
+}
+
+/* SLIDER */
+.slider{
+    display:flex;
+    overflow:hidden;
+    border-radius:12px;
+}
+
+.slider img{
+    width:100%;
+    animation:slide 12s infinite;
+}
+
+@keyframes slide{
+    0%{transform:translateX(0);}
+    33%{transform:translateX(-100%);}
+    66%{transform:translateX(-200%);}
+}
+
+/* SERVICES */
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card div{
+    padding:20px;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+    background:#1f3c88;
+    color:white;
+    padding:40px;
+    border-radius:10px;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    background:#1f3c88;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>TechNova Solutions</h1>
+        <p>We Build Digital Experiences</p>
+        <a href="#services">Explore Services</a>
+    </div>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="section-title">
+        <h2>About Us</h2>
+    </div>
+    <p style="text-align:center;">
+        TechNova Solutions delivers modern web, software and digital solutions
+        helping businesses grow globally with technology.
+    </p>
+</section>
+
+<!-- IMAGE SLIDER -->
+<section id="gallery">
+    <div class="section-title">
+        <h2>Our Work</h2>
+    </div>
+    <div class="slider">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <div class="section-title">
+        <h2>Our Services</h2>
+    </div>
+
+    <div class="services">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+            <div>
+                <h3>Web Development</h3>
+                <p>Professional, responsive and scalable websites.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692">
+            <div>
+                <h3>Software Solutions</h3>
+                <p>Custom software tailored to your business needs.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d">
+            <div>
+                <h3>UI / UX Design</h3>
+                <p>Clean, modern and user-friendly designs.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section>
+    <div class="testimonial">
+        <h2>What Clients Say</h2>
+        <p>"TechNova transformed our business with an amazing website!"</p>
+        <strong>– Happy Client</strong>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+    </div>
+    <p style="text-align:center;">📧 info@technova.com</p>
+    <p style="text-align:center;">📞 +91 98765 43210</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 TechNova Solutions | All Rights Reserved
+</footer>
+
+</body>
+</html>
